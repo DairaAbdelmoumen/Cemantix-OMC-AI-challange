@@ -1,0 +1,22 @@
+VOCABULARY = [
+    "knowledge",
+    "learning",
+    "education",
+    "sharing",
+    "community",
+    "collaboration",
+    "team",
+    "innovation",
+    "idea",
+    "technology",
+    "المعرفة",
+    "تعلم",
+    "تعليم",
+    "مشاركة",
+    "مجتمع",
+    "تعاون",
+    "فريق",
+    "ابتكار",
+    "فكرة",
+    "تكنولوجيا"
+]
